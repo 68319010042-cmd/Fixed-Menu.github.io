@@ -1,0 +1,27 @@
+.navbar {
+  background-color: #36e9b9;
+  padding: 15px;
+  position: -webkit-sticky; 
+  position: sticky;
+  top: 0; 
+  z-index: 1000; 
+}
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  display: block;
+}
+.navbar a:hover {
+  background-color: #7efcdb;
+  color: #fffffd;
+}
